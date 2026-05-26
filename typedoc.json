@@ -1,0 +1,16 @@
+{
+  "entryPoints": [
+    "packages/core",
+    "packages/hooks",
+    "packages/net",
+    "packages/perp",
+    "packages/trading-view",
+    "packages/types"
+  ],
+  "name": "Orderly SDKs",
+  "entryPointStrategy": "packages",
+  "includeVersion": false,
+  "json": "apps/docs/_doc_meta_/documentation.json",
+  "plugin": ["typedoc-plugin-markdown"],
+  "out": "./docs"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "tsconfig",
+  "version": "1.0.4-alpha.3",
+  "private": true,
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

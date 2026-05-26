@@ -1,0 +1,4 @@
+include:
+  - project: "orderlynetwork/orderly-fe/common-ci"
+    ref: main
+    file: "momorepo-release.yaml"

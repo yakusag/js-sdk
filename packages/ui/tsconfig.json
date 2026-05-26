@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.build.json",
+  "compilerOptions": {
+    "paths": {
+      "@orderly.network/utils": [
+        "../utils/src"
+      ],
+      "@orderly.network/plugin-core": [
+        "../plugin-core/src"
+      ]
+    },
+  }
+}
